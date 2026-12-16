@@ -25,21 +25,21 @@ A Collector requires two output Kinesis Streams and a Load Balancer which is dep
 ```hcl
 module "raw_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "raw-stream"
 }
 
 module "bad_1_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "bad-1-stream"
 }
 
 module "collector_lb" {
   source  = "snowplow-devops/alb/aws"
-  version = "0.2.0"
+  version = "0.2.3"
 
   name              = "collector-lb"
   vpc_id            = var.vpc_id
