@@ -1,6 +1,6 @@
 locals {
   module_name    = "collector-${var.sink_type}-ec2"
-  module_version = "0.10.3"
+  module_version = "0.10.5"
 
   app_name    = "stream-collector"
   app_version = var.app_version
