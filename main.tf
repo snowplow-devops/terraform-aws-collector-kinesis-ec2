@@ -345,7 +345,7 @@ locals {
 
 module "service" {
   source  = "snowplow-devops/service-ec2/aws"
-  version = "0.3.6"
+  version = "0.3.7"
 
   user_supplied_script = local.user_data
   name                 = var.name
